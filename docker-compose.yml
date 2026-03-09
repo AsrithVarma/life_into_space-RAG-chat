@@ -1,5 +1,5 @@
 # ==========================================================================
-# GroundHog RAG Chat -- Docker Compose (database only)
+# Life Into Space RAG Chat -- Docker Compose (database only)
 # ==========================================================================
 # This file runs PostgreSQL with pgvector in a container.  The backend and
 # frontend still run natively on your host machine.

@@ -90,7 +90,7 @@ export default function Sidebar({ conversations = [], activeId, onSelect, onNewC
 
       {/* ---- Footer branding ---- */}
       <div className="border-t border-[#2a2a3e] px-4 py-3">
-        <p className="text-[10px] text-gray-600">GroundHog RAG Chat</p>
+        <p className="text-[10px] text-gray-600">Life Into Space RAG Chat</p>
       </div>
     </aside>
   );

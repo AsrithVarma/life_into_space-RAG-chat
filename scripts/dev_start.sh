@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # ==========================================================================
-# GroundHog RAG Chat -- Development Launcher (Linux / macOS)
+# Life Into Space RAG Chat -- Development Launcher (Linux / macOS)
 # ==========================================================================
 # This script checks prerequisites, runs migrations, and starts the backend
 # and frontend in separate terminal windows / tabs.
@@ -32,7 +32,7 @@ error() { echo -e "${RED}[ERROR]${NC} $*"; }
 
 echo ""
 echo "========================================"
-echo " GroundHog RAG Chat -- Dev Launcher"
+echo " Life Into Space RAG Chat -- Dev Launcher"
 echo "========================================"
 echo ""
 

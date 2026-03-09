@@ -1,6 +1,6 @@
 @echo off
 REM ==========================================================================
-REM GroundHog RAG Chat -- Development Launcher (Windows)
+REM Life Into Space RAG Chat -- Development Launcher (Windows)
 REM ==========================================================================
 REM This script checks prerequisites, runs migrations, and starts the backend
 REM and frontend in separate command windows.
@@ -10,7 +10,7 @@ setlocal enabledelayedexpansion
 
 echo.
 echo ========================================
-echo  GroundHog RAG Chat -- Dev Launcher
+echo  Life Into Space RAG Chat -- Dev Launcher
 echo ========================================
 echo.
 

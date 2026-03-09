@@ -1,4 +1,4 @@
-# GroundHog RAG Chat
+# Life Into Space RAG Chat
 
 A local Retrieval-Augmented Generation (RAG) chat system that lets you upload
 documents (PDF, DOCX, TXT, Markdown, HTML, CSV) and ask questions about their

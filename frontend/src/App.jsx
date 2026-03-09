@@ -46,7 +46,7 @@ export default function App() {
           <h1 className="text-sm font-medium text-gray-300">
             {activeId
               ? conversations.find((c) => c.id === activeId)?.title || 'Chat'
-              : 'GroundHog RAG Chat'}
+              : 'Life Into Space RAG Chat'}
           </h1>
           <button
             onClick={() => setShowDocs((prev) => !prev)}
