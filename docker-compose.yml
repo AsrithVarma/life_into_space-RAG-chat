@@ -1,0 +1,42 @@
+# ==========================================================================
+# GroundHog RAG Chat -- Docker Compose (database only)
+# ==========================================================================
+# This file runs PostgreSQL with pgvector in a container.  The backend and
+# frontend still run natively on your host machine.
+#
+# Usage:
+#   docker compose up -d          # start the database
+#   docker compose down           # stop  the database
+#   docker compose down -v        # stop  and delete all data
+#
+# After starting, set this in  backend/.env:
+#   DATABASE_URL=postgresql+asyncpg://postgres:postgres@localhost:5432/ragdb
+# ==========================================================================
+
+services:
+  db:
+    image: pgvector/pgvector:pg17
+    container_name: ragchat-postgres
+    restart: unless-stopped
+
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: ragdb
+
+    ports:
+      - "5432:5432"
+
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d ragdb"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 15s
+
+volumes:
+  pgdata:
+    driver: local
